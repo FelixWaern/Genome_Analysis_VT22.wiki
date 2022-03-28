@@ -1,14 +1,23 @@
 Project Plan
 
 The goals of the project are:
+
     ● Assemble a complete genome from PacBio reads.
+
     ● Annotate that genome.
+
     ● Synteny comparison with other genomes.
+
     ● Perform differential expression analysis. 
+
     ● If possible, perform additional analysis, this could include:
+
         ● Identify other non-transcribed regions in the genome for example repeats, promoters, etc
+
         ● Compare complete genome to related species/strains 
+
         ● Compare specific genes with related species, for example resistance for metalic enviroment, pH regulation, etc
+
 
 
 ● What is the aim of your project? What question(s) do you want to answer with your
