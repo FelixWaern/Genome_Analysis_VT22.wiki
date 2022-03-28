@@ -20,26 +20,66 @@ The goals of the project are:
 
 
 
-● What is the aim of your project? What question(s) do you want to answer with your
-research?
 I want to answer the following questions with this project:
+
     ● What does the complete genome look like? What genes are located where?
+
     ● How is the genome structured compared to other similar genomes?
+
     ● How does the enviroment change the expression of genes?
 
 
-● What type of analyses will you perform in order to answer these questions? And in
-which order? Which softwares will you use? Are there any time bottlenecks? If so,
-can you identify any analyses that will require longer times?
-To answer these questions several different analysis will have to be done. But before the analysis part of the project can be performed several other processing step will have to be performed. They are listed by order of excecution below.
+To answer these questions several different analysis will have to be done. But before the analysis part of the project can be performed several other processing step will have to be performed. All steps planned for the project are listed in order of excecution below.
 
-Reads preprocessing. --What it does-- Why----
+Reads preprocessing.  To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. Especially adapters since they are not part of the actual genome. 
 Software: Trimmomatic
+Input: Whole genome shotgun (WGS) sequence data. FASTQ.
+Output: Trimmed reads. 
+Estimated runtime: 15 min per file
+
+DNA Assembly. Assembles the genome based on the reads. 
+Software: Canu
+Input: WGS data. FASTQ or FASTQC
+Output: Assembled sequence. Fasta
+Estimated runtime: 11.5 h
+
+Assembly evaluation. --What it does-- Why----
+Software: Quast
 Input: 
 Output:
-Estimated runtime: 15 min per file, ___files, total runtime: ___
+Estimated runtime: <15 min
 
+Annotation. --What it does-- Why----
+Software: Prokka
+Input: 
+Output:
+Estimated runtime: <5 min
 
+Mapping. --What it does-- Why----
+Software: BWA
+Input: 
+Output:
+Estimated runtime: 5 h
+
+Read Counting. --What it does-- Why----
+Software: Htseq
+Input: 
+Output:
+Estimated runtime: 8 h
+
+Expression analysis --What it does-- Why----
+Software: DESeq2
+Input: 
+Output:
+Estimated runtime: Varaible
+
+Visualization of the genomes. --What it does-- Why----
+Software: IGV
+Input:
+Output:
+Estimated runtime
+
+There are 3 softwares which will require substaintionally longer runtime compared to the other and it is therefore crucial that everything going into those runs is checked carefully beforehand.
 
 List all software and their input, output, what they do, run time osv
 Make a flowchart of the process.
@@ -91,5 +131,5 @@ o	What does your data look like
 •	Why do they compare gene expression of L. ferriphilum growing in continuous cultures (with Fe2+) versus in bioleaching cultures (containing chalcopyrite)?
 •	What were the main results and conclusions of this study?
 
-KEEP GOOD DATA STRUCTURE FROM BEGINNING
+KEEP GOOD DATA STRUCTURE FROM BEGINNING. Data management plan
 Have a daily log
