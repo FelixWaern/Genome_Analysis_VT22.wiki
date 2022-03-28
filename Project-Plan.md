@@ -82,13 +82,14 @@ Annotate the genome. Connect biological information to the elements in the seque
 > Estimated runtime: <5 min
 
 
-### Homology search. -------------------GÖR----------
+### Homology search. 
+To gain insight into how the focal species relate to other species as well as gain information about synteny of the genome. 
 
-> Software: 
+> Software: blast
 
-> Input: 
+> Input: Sequence, fasta
 
-> Output: 
+> Output: Comparisson file.
 
 > Estimated runtime: Variable
 
@@ -111,11 +112,11 @@ Determine what reads have originate from what part of the reference genome.
 
 How many reads map to certain genomic features. 
 
-Software: Htseq
+> Software: Htseq
 
-Input: Aligned reads, SAM. Gene model file, GTF format, orgininate from GFF file from before.  
+> Input: Aligned reads, SAM. Gene model file, GTF format, orgininate from GFF file from before.  
 
-Output: Annotated and counted sequence file, SAM. Separate text file (htseq-count-info.txt) listing how many reads were not assigned, could not be counted, to low alignment score, could not be aligned, and  hade more than one alignment.
+> Output: Annotated and counted sequence file, SAM. Separate text file (htseq-count-info.txt) listing how many reads were not assigned, could not be counted, to low alignment score, could not be aligned, and  hade more than one alignment.
 
 Estimated runtime: 8 h
 
@@ -127,7 +128,7 @@ Compare gene expression between samples.
 
 > Input: Count tables for samples. SAM
 
-> Output:Table of differentially expressed genes, tsv format. Report file, pdf. Summary, txt.
+> Output: Table of differentially expressed genes, tsv format. Report file, pdf. Summary, txt.
 
 > Estimated runtime: Varaible
 
@@ -148,38 +149,31 @@ There are 3 softwares which will require substaintionally longer runtime compare
 
 Make a flowchart of the process.
 
+## Time frame: 
 
-● What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished
-running all the softwares so you can start to analyze the data?
+The time frame for the project is based on the student manual. 
+
+* 29/3. Done with the project plan.
+* 19/4 Genome assembly and annotation done. This means having run trimmomatic, canu, quast, & prokka.
+* 27/4 Completed comparative genomics. Having run blast.
+* 11/5 Completed RNA mapping. Having run BWA, Htseq, DEseq2. 
+* 18/5 Completed all analysis, including IGV, and finished the lab. 
 
 
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
+## Data types and storage. 
+There will mainly be DNA sequence dat and RNA sequence data. This means i will mainly work with different forms of fasta files and SAM file, as well as som gff files. We have 32 gb of storage available, the content of the our data directory is 36 gb but however we will not copy all of it. Becuase we have a limited amount of data storage and the raw data is quite large the saved data from the analysis will have to be managed as to not exceed the capacity. When looking at the pipeline we see that we don't need that many files, however unless old files are removed we risk filling all the storage during the project. 
 
 
+## Data organization
 ● How will you organize your data? (see “Project Organization”)
 To make your project plan you will need to have read and understood
 
 
 
-•	What softwares would you use? 
-        Read preprocessing: Trimmomatic
-•	In what order?
-•	What is input and output data?
-•	What happens in each step?
 
-•	Very briefly, what is the purpose of the study? 
-•	What would be the main steps you need to take?
-•	Have you experience with git/github and Uppmax?
-o	What are your thoughts about using github and Uppmax?
-•	What would you need to find out before you can start?
-o	How to use git/github
-o	How to use Uppmax
-o	What does your data look like
-•	How would you structure your project plan, what is needed for a good project plan in general?
-•	What is metadata and where can you find it?
+
+
+
 •	What are your expectations of your results vs the actual study?
 •	Where can you find information about how to use a software etc.
 •	What to do when you are stuck, what resources do you have?
