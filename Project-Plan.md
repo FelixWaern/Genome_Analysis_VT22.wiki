@@ -56,11 +56,18 @@ To answer these questions several different analysis will have to be done. But b
 
 > Estimated runtime: 11.5 h
 
-Assembly evaluation. --What it does-- Why--------------------------------FROM HEEEEERE----------------
+Assembly evaluation. 
+
+This tests how good an assembly is and we can decide which one to use. Assemblies are not guaranteed to be good.
+
 Software: Quast
-Input: 
+
+Input: Assembled sequence, Fasta. 
+
 Output:
+
 Estimated runtime: <15 min
+
 
 Annotation. --What it does-- Why----
 Software: Prokka
