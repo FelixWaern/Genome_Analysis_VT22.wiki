@@ -1,18 +1,33 @@
 # How the different folder in the are organized.
 
-### --Raw Data
+### Data
 -----README
+---------Raw Data
+---------Meta Data
+---------Trimmed Data
 
-### --Intermediate 
+### Intermediate 
 
-### --Results
+### Results
+----README
+----figures
+----reports
+----tables
 
-### --Code
+### Code
+----README
+----Read_trimming
+----Genome_assembly
+----Genome_annotation
+----Genomic_comparisson
+----Alignment
+----Counting
+----Differential_expression
+----visualization
 
+
+### Logs
 ----README
 
-### --Logs
-  --README
-
-### --Scratch 
+### Scratch 
 ----README
