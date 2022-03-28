@@ -45,11 +45,16 @@ To answer these questions several different analysis will have to be done. But b
 > Estimated runtime: 15 min per file
 
 
-DNA Assembly. Assembles the genome based on the reads. 
-Software: Canu
-Input: WGS data. FASTQ or FASTQC
-Output: Assembled sequence. Fasta
-Estimated runtime: 11.5 h
+### DNA Assembly.
+
+> Assembles the genome based on the reads. 
+> Software: Canu
+
+> Input: WGS data. FASTQ or FASTQC
+
+> Output: Assembled sequence. Fasta
+
+> Estimated runtime: 11.5 h
 
 Assembly evaluation. --What it does-- Why--------------------------------FROM HEEEEERE----------------
 Software: Quast
