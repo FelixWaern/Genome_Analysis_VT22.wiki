@@ -165,7 +165,3 @@ There will mainly be DNA sequence dat and RNA sequence data. This means i will m
 ## Data organization
 The data is organized according to the repository structure in the GitHub wiki, see [repository structure](https://github.com/FelixWaern/Genome_Analysis_VT22/wiki/Repository-Structure)
 
-
-
-KEEP GOOD DATA STRUCTURE FROM BEGINNING. Data management plan
-Have a daily log
