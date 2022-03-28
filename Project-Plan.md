@@ -147,8 +147,6 @@ Certain patterns and information may be more accesible through graphic visualiza
 There are 3 softwares which will require substaintionally longer runtime compared to the other and it is therefore crucial that everything going into those runs is checked carefully beforehand.
 
 
-Make a flowchart of the process.
-
 ## Time frame: 
 
 The time frame for the project is based on the student manual. 
@@ -167,29 +165,7 @@ There will mainly be DNA sequence dat and RNA sequence data. This means i will m
 ## Data organization
 The data is organized according to the repository structure in the GitHub wiki, see [repository structure](https://github.com/FelixWaern/Genome_Analysis_VT22/wiki/Repository-Structure)
 
-● How will you organize your data? (see “Project Organization”)
 
-
-
-
-
-
-
-
-•	What are your expectations of your results vs the actual study?
-•	Where can you find information about how to use a software etc.
-•	What to do when you are stuck, what resources do you have?
-•	How, when and where can you contact the teachers? 
-
-•	What kind of bacteria is Leptospirillum ferriphilum, and what is the purpose of studying it? So it is an bacteria which is able to sustain itself purely by iron ions essentially. It is interesting because it does this by breaking up iron-sulphide bonds in ore. This makes the iron dilutable and thus we are able to utilize this as a mining method. It also has some interesting properties when it comes to nitrogen fixation, biofilm creating and interbacterial communication, metal resistance, and pH regulation. 
-•	What kind of sequencing data was used for the genome assembly? So they used PacBio, Single-molecule-real-time (SMRT) long read sequences for the assembly, and RNA transcript and proteomic data for the expression analysis-RNA transcript data was obtained with by using transcript protocols and data analysis. Proteomic data was obtained with mass spectrometry using LTQ orbitrap. 
-•	How was the assembly curated and annotated? 
-•	Can you think of more ways of validating the assembly?
-•	What is functional annotation and how was it used in this study?
-•	What is read trimming and why is it useful?
-•	What is differential expression analysis and what was it used for in this study?
-•	Why do they compare gene expression of L. ferriphilum growing in continuous cultures (with Fe2+) versus in bioleaching cultures (containing chalcopyrite)?
-•	What were the main results and conclusions of this study?
 
 KEEP GOOD DATA STRUCTURE FROM BEGINNING. Data management plan
 Have a daily log
