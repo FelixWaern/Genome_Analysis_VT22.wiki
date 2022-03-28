@@ -1,18 +1,18 @@
-How the different folder in the are organized.
+# How the different folder in the are organized.
 
+### --Raw Data
+-----README
 
---Raw Data
+### --Intermediate 
+
+### --Results
+
+### --Code
+
+----README
+
+### --Logs
   --README
 
---Intermediate 
-
---Results
-
---Code
-  --README
-
---Logs
-  --README
-
---Scratch 
-  --README
+### --Scratch 
+----README
