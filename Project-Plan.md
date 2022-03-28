@@ -1,6 +1,6 @@
-Project Plan
+# Project Plan
 
-The goals of the project are:
+## The goals of the project are:
 
     ● Assemble a complete genome from PacBio reads.
 
@@ -20,7 +20,7 @@ The goals of the project are:
 
 
 
-I want to answer the following questions with this project:
+## I want to answer the following questions with this project:
 
     ● What does the complete genome look like? What genes are located where?
 
@@ -29,13 +29,14 @@ I want to answer the following questions with this project:
     ● How does the enviroment change the expression of genes?
 
 
+## Pipeline: 
 To answer these questions several different analysis will have to be done. But before the analysis part of the project can be performed several other processing step will have to be performed. All steps planned for the project are listed in order of excecution below.
 
-> Reads preprocessing.  To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. Especially adapters since they are not part of the actual genome. 
-> Software: Trimmomatic
-> Input: Whole genome shotgun (WGS) sequence data. FASTQ.
-> Output: Trimmed reads. 
-> Estimated runtime: 15 min per file
+Reads preprocessing.  To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. Especially adapters since they are not part of the actual genome. 
+Software: Trimmomatic
+Input: Whole genome shotgun (WGS) sequence data. FASTQ.
+Output: Trimmed reads. 
+Estimated runtime: 15 min per file
 
 
 DNA Assembly. Assembles the genome based on the reads. 
