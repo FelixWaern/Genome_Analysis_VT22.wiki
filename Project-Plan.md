@@ -38,7 +38,7 @@ To answer these questions several different analysis will have to be done. But b
 
 > Software: Trimmomatic
 
-> Input: Whole genome shotgun (WGS) sequence data. FASTQ.
+> Input: Whole genome shotgun (WGS) sequence data, FASTQ.
 
 > Output: Trimmed reads. 
 
@@ -52,56 +52,100 @@ To answer these questions several different analysis will have to be done. But b
 
 > Input: WGS data. FASTQ or FASTQC
 
-> Output: Assembled sequence. Fasta
+> Output: Assembled sequence, FASTA
 
 > Estimated runtime: 11.5 h
 
-Assembly evaluation. 
+### Assembly evaluation. 
 
 This tests how good an assembly is and we can decide which one to use. Assemblies are not guaranteed to be good.
 
-Software: Quast
+> Software: Quast
 
-Input: Assembled sequence, Fasta. 
+> Input: Assmbled sequence, FASTA.
 
-Output:
+> Output: Assembly assesment, txt file.
 
-Estimated runtime: <15 min
+> Estimated runtime: <15 min
 
 
-Annotation. --What it does-- Why----
-Software: Prokka
-Input: 
-Output:
-Estimated runtime: <5 min
+### Annotation. 
 
-Mapping. --What it does-- Why----
-Software: BWA
-Input: 
-Output:
-Estimated runtime: 5 h
+Annotate the genome. Connect biological information to the elements in the sequence. That is to connect whatever function they may posses to a region. 
 
-Read Counting. --What it does-- Why----
+> Software: Prokka
+
+> Input: Assembled sequence, FASTA
+
+> Output: Master annotation file, GFF3 format. 
+
+> Estimated runtime: <5 min
+
+
+### Homology search. -------------------GÖR----------
+
+> Software: 
+
+> Input: 
+
+> Output: 
+
+> Estimated runtime: Variable
+
+
+
+### Mapping/Alignment.
+
+Determine what reads have originate from what part of the reference genome. 
+
+> Software: BWA
+
+> Input: Reference genome, FASTA. RNA-reads, FASTA.
+
+> Output: Alignment information of sequences that are mapped against the reference sequence. SAM file. 
+
+> Estimated runtime: 5 h
+
+
+### Read Counting.
+
+How many reads map to certain genomic features. 
+
 Software: Htseq
-Input: 
-Output:
+
+Input: Aligned reads, SAM. Gene model file, GTF format, orgininate from GFF file from before.  
+
+Output: Annotated and counted sequence file, SAM. Separate text file (htseq-count-info.txt) listing how many reads were not assigned, could not be counted, to low alignment score, could not be aligned, and  hade more than one alignment.
+
 Estimated runtime: 8 h
 
-Expression analysis --What it does-- Why----
-Software: DESeq2
-Input: 
-Output:
-Estimated runtime: Varaible
 
-Visualization of the genomes. --What it does-- Why----
-Software: IGV
-Input:
-Output:
-Estimated runtime
+### Expression analysis: 
+Compare gene expression between samples.
+
+> Software: DESeq2
+
+> Input: Count tables for samples. SAM
+
+> Output:Table of differentially expressed genes, tsv format. Report file, pdf. Summary, txt.
+
+> Estimated runtime: Varaible
+
+### Visualization of the genome.
+
+Certain patterns and information may be more accesible through graphic visualization. Visualization can also help togain a better understanding of the focal species.
+
+> Software: IGV
+
+> Input: Differnt forms of genomic data, SAM or fasta in our case. 
+
+> Output: Visualizaiton of the genome. 
+
+> Estimated runtime: Variable
 
 There are 3 softwares which will require substaintionally longer runtime compared to the other and it is therefore crucial that everything going into those runs is checked carefully beforehand.
 
-List all software and their input, output, what they do, run time osv
+
 Make a flowchart of the process.
 
 
