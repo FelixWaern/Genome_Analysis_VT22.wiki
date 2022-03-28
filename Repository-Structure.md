@@ -4,11 +4,11 @@
 
 > -----README
 
-> ---------Raw Data
+> -----Raw Data
 
-> ---------Meta Data
+> -----Meta Data
 
-> ---------Trimmed Data
+> -----Trimmed Data
 
 ### Intermediate 
 
