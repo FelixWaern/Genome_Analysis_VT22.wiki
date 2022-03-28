@@ -165,6 +165,7 @@ There will mainly be DNA sequence dat and RNA sequence data. This means i will m
 
 
 ## Data organization
+The data is organized according to the repository structure, 
 ● How will you organize your data? (see “Project Organization”)
 To make your project plan you will need to have read and understood
 
