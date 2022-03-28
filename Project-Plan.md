@@ -33,9 +33,13 @@
 To answer these questions several different analysis will have to be done. But before the analysis part of the project can be performed several other processing step will have to be performed. All steps planned for the project are listed in order of excecution below.
 
 Reads preprocessing.  To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. Especially adapters since they are not part of the actual genome. 
+
 Software: Trimmomatic
+
 Input: Whole genome shotgun (WGS) sequence data. FASTQ.
+
 Output: Trimmed reads. 
+
 Estimated runtime: 15 min per file
 
 
