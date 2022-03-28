@@ -118,7 +118,7 @@ How many reads map to certain genomic features.
 
 > Output: Annotated and counted sequence file, SAM. Separate text file (htseq-count-info.txt) listing how many reads were not assigned, could not be counted, to low alignment score, could not be aligned, and  hade more than one alignment.
 
-Estimated runtime: 8 h
+> Estimated runtime: 8 h
 
 
 ### Expression analysis: 
