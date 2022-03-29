@@ -1,1 +1,2 @@
-Pipeline with commands
+# Pipeline with commands
+Step by step process of the lab
