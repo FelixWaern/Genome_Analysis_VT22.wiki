@@ -99,7 +99,7 @@ Annotate the genome. Connect biological information to the elements in the seque
 
 
 ### Homology search. 
-To gain insight into how the focal species relate to other species as well as gain information about synteny of the genome. 
+To gain insight into how the focal species relate to other species as well as gain information about synteny of regions of interest between the focal species and other species. 
 
 > Software: blast
 
