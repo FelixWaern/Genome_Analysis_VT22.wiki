@@ -10,7 +10,7 @@ My goal is similar to that of Christel et al, which is to assemble a complete ge
 
     ● Annotate that genome.
 
-    ● Synteny comparison with other genomes.
+    ● Synteny comparison with other species.
 
     ● Perform differential expression analysis. 
 
