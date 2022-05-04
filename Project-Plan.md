@@ -179,5 +179,6 @@ There will mainly be DNA sequence dat and RNA sequence data. This means i will m
 
 
 ## Data organization
+The files and scripts will be named according to their content or function. Script will also be named according to the order of excecution in the pipeline. 
 The data is organized according to the repository structure in the GitHub wiki, see [repository structure](https://github.com/FelixWaern/Genome_Analysis_VT22/wiki/Repository-Structure)
 
