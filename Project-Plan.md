@@ -1,5 +1,9 @@
 # Project Plan
 
+## Project background
+The project is based on the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" by Christel et al. (2017). They studied the bacteria Leptospirillum ferriphilum and were able to assemble the genome of a certain strain, the DSM 14647T, which hade not been assembled before. They were also able to annotate which revealed several previously undiscovered traits. Moreover, cultures grown in different medium were compared to shed light on the expression levels of certain RNA transcript and proteins under different conditions. 
+My goal is similar to that of Christel et al, which is to assemble a complete genome, annotate that genome, and then compare expressions under different conditions. These steps are essentially a replication of the results in the article. However if time allows I could continue the exploration of the L.ferriphilum DSM 14647T genome by trying to identify non-transcribed regions, perform comparative genomics to gain a further understanding of the molecular evolution of the species, or compare genes of intresset which are connected to certain functions. 
+
 ## The goals of the project are:
 
     ● Assemble a complete genome from PacBio reads.
