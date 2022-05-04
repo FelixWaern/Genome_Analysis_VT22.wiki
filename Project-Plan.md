@@ -38,11 +38,11 @@ To answer these questions several different analysis will have to be done. But b
 
 ### Reads preprocessing.
 
-> To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. Especially adapters since they are not part of the actual genome. 
+> To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. 
 
 > Software: Trimmomatic
 
-> Input: Whole genome shotgun (WGS) sequence data, FASTQ.
+> Input: RNA reads.
 
 > Output: Trimmed reads. 
 
