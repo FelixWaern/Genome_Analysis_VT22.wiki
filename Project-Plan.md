@@ -36,6 +36,18 @@ My goal is similar to that of Christel et al, which is to assemble a complete ge
 ## Pipeline: 
 To answer these questions several different analysis will have to be done. But before the analysis part of the project can be performed several other processing step will have to be performed. All steps planned for the project are listed in order of excecution below.
 
+### RNA reads quality control
+
+> To check the quality of the raw RNA reads
+
+> Software: FastQC
+
+> Input: RNA reads, FASTQ file.
+
+> Output: Overview of the quality of the data.
+
+> Estimated runtime: 15 min
+
 ### Reads preprocessing.
 
 > To remove low-quality base-calls and present adapters in the reads since this can cause problems further down in the analysis. 
@@ -48,10 +60,10 @@ To answer these questions several different analysis will have to be done. But b
 
 > Estimated runtime: 15 min per file
 
-
 ### DNA Assembly.
 
 > Assembles the genome based on the reads. 
+
 > Software: Canu
 
 > Input: WGS data. FASTQ or FASTQC
