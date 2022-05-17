@@ -48,4 +48,19 @@ First we assemble the genome with canu with the following paramter settings:
 9. MINLEN:40   Drop reads below the 40 bases long 
 10. MAXINFO:40:0.5   This parameter specifies the read length which is likely to allow the location of the read within the target sequence to be determined.
 
+## bwa. Alignment. Run bwa each rna read files.  
+
+First used bwa index on my genome. 
+
+For bwa used the following parameters:
+
+1. mem In the paired-end mode, the mem command will infer the read orientation and the insert size distribution from a batch of reads.
+2. path to my genome from canu.
+3. input path for the forward and reverse trimmed rna reads for the paired ends. 
+
+Pipeline the output into samtools and perform samtools sort. Use with the following parameters.
+
+1. Number of threads(-@) Set to 4 since that is how many cores we use. 
+2. Output(-o) Output directory and file name. 
+
 
