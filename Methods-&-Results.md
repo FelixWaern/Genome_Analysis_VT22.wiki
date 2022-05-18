@@ -45,6 +45,14 @@ Genomic comparisson. Used the following parameters:
 
 ## FastQC. 
 
+FastQC checks the quality of the reads and provides an easy to understand report. This is done before and after the trimming of the reads. The report produces lots of usefull graphs and statistics, however 3 of them were particularly intressting for me; "Quality sccores across all bases", "Quality score distribution over all sequences", and "Distribution of sequence length over all sequences". They are presented below, first before trimmomatic then after. 
+
+### Before Trimmomatic
+
+### After Trimmomatic
+
+Results: The analysis and information gained from these graphs will be discussed in the last section "Discussion". 
+
 RNA read evsaluation. Used the following parameters:
 
 1. Path to reads. Set to the raw_data/RNA_raw_data/*  That is all reads.
@@ -53,7 +61,7 @@ RNA read evsaluation. Used the following parameters:
 
 ## Trimmomatic. 
 
-Trim the raw rna reads. Run for each of the raw rna data reads, run as pairs. Used the following parameters:
+Trim the raw rna reads. Run for each of the raw rna data reads, run as pairs. This is only required for our RNA reads since canu has a built in trimming tool when we pass our DNA reads into it. Used the following parameters:
 
 1. Paired end. PE.
 2. -phred33. Not sure what this does but the tutorial used it and it seems to work fine.
