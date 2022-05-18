@@ -110,9 +110,11 @@ This is the most important part of the analysis so I will explain a bit more in 
 
 Differential gene expression was done using this guide: http://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html
 
-The actual code is written in R and called on from a bash script which was sent to Uppmax. Using the counts from before we can compare the two cultures, contineous and mineral, similarly to the article. The guide was made for a different dataset, and different p-value cutoffs were tested.
+The actual code is written in R and called on from a bash script which was sent to Uppmax. Using the counts from before we can compare the two cultures, contineous and mineral, similarly to the article. 
 
-A p-value of 0.05 is statistically significant but I wanted to look for even higher grades of certainty. I used both 0.05 and 0.001. The results are presented in the graphs below. 
+A p-value of 0.05 is statistically significant which is what I used. The results are presented below, one where log fold change is shrunk to help with visualization and one with the normal result.
+
+
 
 
 
