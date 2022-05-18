@@ -125,7 +125,7 @@ According to the guide, the estimates are "the estimates are of the logarithmic 
 The guide explains the second plot as the following: "...shrunken log2 fold changes, which remove the noise associated with log2 fold changes from low count genes without requiring arbitrary filtering thresholds."
 
 
-The results from the lab are discussed in the last section, "Discussion & Conclusion".
+The results from the lab are discussed in the next section, "Discussion".
 
 
 
