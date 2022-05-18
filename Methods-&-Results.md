@@ -1,6 +1,8 @@
 # Describing the different algorithms and methods used.
 
-## Canu. Assemble the genome from PacBio reads with canu with the following paramter settings: 
+## Canu. 
+
+Assemble the genome from PacBio reads with canu with the following paramter settings: 
 
 1. Directory(-d). Where we output our results. I specified our results/canu folder.
 2. Assembly-prefix(-p). What the assembly is named. I chose assembled_genome.
@@ -10,30 +12,40 @@
 6. -pacbio. What sort of reads we have, which are from pacbio.
 7. Our input directory, where we chose the raw data folder with everything ending with .fastq.gz
 
-## Quast. Evaluate the assembly. Used the following parameters: 
+## Quast. 
+
+Evaluate the assembly. Used the following parameters: 
 
 1. Reference genome (-R). Reference genome to compare to, set as raw_data/reference/OBMB01.fasta 
 2. Our genome. Set as our assembled genome from canu. 
 
-## prokka. Annotate the genome. Used the following parameters:
+## prokka. 
+
+Annotate the genome. Used the following parameters:
 
 1. out directory(--outdir) Set as the results/prokka folder.
 2. input(--force) Set as all the files ending with contigs.fasta from the assembled genome from canu.
 
-## blastn. Genomic comparisson. Used the following parameters:
+## blastn. 
+
+Genomic comparisson. Used the following parameters:
 
 1. input genome(-query). The assembled genome from canu ending with contigs.fasta
 2. reference genome(-subject) The genome to be compare to. Used genome from https://www.ncbi.nlm.nih.gov/data-hub/genome/GCF_000284315.1/
 3. Tabular output format(-outfmt) Set as 6 which means gapopen
 4. output file(-out) Set to the result directory and named the file
 
-## FastQC. RNA read evsaluation. Used the following parameters:
+## FastQC. 
+
+RNA read evsaluation. Used the following parameters:
 
 1. Path to reads. Set to the raw_data/RNA_raw_data/*  That is all reads.
 2. Number of threads (-t) Set to 4. That is the same number as cores specified.
 3. Output (-o). Specifiy the output directory and file name
 
-## Trimmomatic. Trim the raw rna reads. Run for each of the raw rna data reads, run as pairs. Used the following parameters:
+## Trimmomatic. 
+
+Trim the raw rna reads. Run for each of the raw rna data reads, run as pairs. Used the following parameters:
 
 1. Paired end. PE.
 2. -phred33. Not sure what this does but the tutorial used it and it seems to work fine.
@@ -46,7 +58,9 @@
 9. MINLEN:40   Drop reads below the 40 bases long 
 10. MAXINFO:40:0.5   This parameter specifies the read length which is likely to allow the location of the read within the target sequence to be determined.
 
-## bwa. Alignment. Run bwa each rna read files.  
+## bwa. 
+
+Alignment. Run bwa each rna read files.  
 
 First used bwa index on my genome. 
 
