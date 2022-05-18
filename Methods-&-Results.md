@@ -66,6 +66,8 @@ Trim the raw rna reads. Run for each of the raw rna data reads, run as pairs. Us
 9. MINLEN:40   Drop reads below the 40 bases long 
 10. MAXINFO:40:0.5   This parameter specifies the read length which is likely to allow the location of the read within the target sequence to be determined.
 
+Result: See FastQC for trimmomatic results
+
 ## bwa. 
 
 Alignment. Run bwa each rna read files.  
