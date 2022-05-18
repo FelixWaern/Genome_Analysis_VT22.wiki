@@ -112,7 +112,9 @@ Differential gene expression was done using this guide: http://bioconductor.org/
 
 The actual code is written in R and called on from a bash script which was sent to Uppmax. Using the counts from before we can compare the two cultures, contineous and mineral, similarly to the article. 
 
-A p-value of 0.05 is statistically significant which is what I used. The results are presented below, one where log fold change is shrunk to help with visualization and one with the normal result.
+A p-value of 0.05 is statistically significant which is what I used. The results are presented below, one where log fold change is shrunk to help with visualization and one with the normal result, as well as a count plot for the gene expression levels. We start with the count plot.
+
+
 
 
 
