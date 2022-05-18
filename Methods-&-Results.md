@@ -116,6 +116,17 @@ A p-value of 0.05 is statistically significant which is what I used. The results
 
 
 
+For this feature, IFBECJGK_00343, we see that the contineous culture hade a lot higher expression level compared to the mineral cultures. I was unfortunetly unable to identify what this but it clearly shows how the cultures differ in expression levels. This feature, is just one of the many dots in the plots below where every dot is a feature. 
+
+
+
+
+
+
+
+
+
+
 
 
 
