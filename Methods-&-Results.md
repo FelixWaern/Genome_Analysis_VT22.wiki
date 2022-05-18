@@ -1,6 +1,6 @@
 # Describing the different algorithms and methods used.
 
-## Canu. First we assemble the genome from PacBio reads with canu with the following paramter settings: 
+## Canu. Assemble the genome from PacBio reads with canu with the following paramter settings: 
 
 1. Directory(-d). Where we output our results. I specified our results/canu folder.
 2. Assembly-prefix(-p). What the assembly is named. I chose assembled_genome.
