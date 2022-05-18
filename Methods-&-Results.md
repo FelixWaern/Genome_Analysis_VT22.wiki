@@ -102,6 +102,6 @@ Htseq has a lot of parameters, explination found here; https://htseq.readthedocs
 7. input path the gff file from prokka. Remember it need to be in a format without nucleotide sequences at the end. 
 8. Specify output directory and filename
 
-
+Result: A combined count.txt file for each of the read files, where the feature is the first column and the counts for each of the read files from before are the following columns. These will need to be seperated for the differential expression analysis so that we have one file for each read file where features are in the first column and counts in the second. 
 
 ## DESeq2
