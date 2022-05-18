@@ -128,7 +128,7 @@ The guide explains the second plot as the following: "...shrunken log2 fold chan
 
 The results from the lab are discussed in the next section, "Discussion".
 
-
+## Discussion
 
 
 
