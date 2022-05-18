@@ -70,7 +70,7 @@ Result: See FastQC for trimmomatic results
 
 ## bwa. 
 
-Alignment. Run bwa each rna read files.  
+Alignment, determine which RNA reads originate from where on the genome. Run bwa each rna read files.  
 
 First used bwa index on my genome. 
 
