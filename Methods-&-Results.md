@@ -118,7 +118,7 @@ A p-value of 0.05 is statistically significant which is what I used. The results
 
 For this feature, IFBECJGK_00343, we see that the contineous culture hade a lot higher expression level compared to the mineral cultures. I was unfortunetly unable to identify what this but it clearly shows how the cultures differ in expression levels. This feature, is just one of the many dots in the plots below where every dot is a feature. 
 
-                 INSERT res_plot_005 here                                            INSERT LFC_plot_005 here
+https://user-images.githubusercontent.com/98013293/169157691-2ed159be-61b8-4e0d-b82f-8fd61f541169.png
 
 
 According to the guide, the estimates are "the estimates are of the logarithmic fold change log2(contineous/mineral)". Which means that if there is no differenece 1/1, then we would get 0 and if contineous has a higher expression rate than mineral then it will be positive and if mineral has a higher expresssion rate then negative. Now, the guide explains that the left plot, res_plot_005, "shows the log2 fold changes attributable to a given variable over the mean of normalized counts for all the samples in the DESeqDataSet". Which is our dataset in our case. The blue dots correspond a p-value below 0.05 (Similiar to the guide but with our p-values). "Points which fall out of the window are plotted as open triangles pointing either up or down." 
