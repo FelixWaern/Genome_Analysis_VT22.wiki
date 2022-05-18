@@ -63,4 +63,6 @@ Pipeline the output into samtools and perform samtools sort. Use with the follow
 1. Number of threads(-@) Set to 4 since that is how many cores we use. 
 2. Output(-o) Output directory and file name. 
 
+## htseq
 
+## DESeq2
