@@ -31,6 +31,9 @@ Annotate the genome. Used the following parameters:
 1. out directory(--outdir) Set as the results/prokka folder.
 2. input(--force) Set as all the files ending with contigs.fasta from the assembled genome from canu.
 
+Result: Annotation was succefull conmpletly successfull according to the slurm output. The GFF output file has to have it's nucleotide sequence at the end of it removed however, becuase apparently it doesen't work in future scripts. Learned this from a classmate and it was done locally using notepad.
+The resulting file can be used for genomic comparisson.
+
 ## blastn. 
 
 Genomic comparisson. Used the following parameters:
