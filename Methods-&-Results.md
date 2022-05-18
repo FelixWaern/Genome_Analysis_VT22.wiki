@@ -105,3 +105,15 @@ Htseq has a lot of parameters, explination found here; https://htseq.readthedocs
 Result: A combined count.txt file for each of the read files, where the feature is the first column and the counts for each of the read files from before are the following columns. These will need to be seperated for the differential expression analysis so that we have one file for each read file where features are in the first column and counts in the second. 
 
 ## DESeq2
+
+This is the most important part of the analysis so I will explain a bit more in depth here.
+
+Differential gene expression was done using this guide: http://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html
+
+The actual code is written in R and called on from a bash script which was sent to Uppmax. Using the counts from before we can compare the two cultures, contineous and mineral, similarly to the article. The guide was made for a different dataset, and different p-value cutoffs were tested.
+
+A p-value of 0.05 is statistically significant but I wanted to look for even higher grades of certainty. I used the following p-values and recorded the results: 0.05, 0.01 ,0.001. The results are presented in the graphs below. 
+
+
+
+
