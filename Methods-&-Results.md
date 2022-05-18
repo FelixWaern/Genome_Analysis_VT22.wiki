@@ -87,4 +87,21 @@ Pipeline the output into samtools and perform samtools sort. Use with the follow
 
 ## htseq
 
+Counting the reads for each identified feauture in the genome. Essentially a measurement of the expression. 
+
+First we need to run samtools index on each of the bam files produced by bwa. 
+
+Htseq has a lot of parameters, explination found here; https://htseq.readthedocs.io/en/release_0.11.1/count.html .Run htseq-count with the following parameters: 
+
+1. format(-f) Use bam
+2. order(-r) Since we have paired end data our alignment has to be sorted, since we sorted using samtools we need to specify pos
+3. stranded(-s) Our data is not from strand specific assays so chose no.
+4. type(-t) Feture type, we have CDS since we look for coding dna sequences.
+5. id attribute(-i) Used to identify the counts in the output table. We specify ID since there are other types like gene_id
+6. input path to all bam files
+7. input path the gff file from prokka. Remember it need to be in a format without nucleotide sequences at the end. 
+8. Specify output directory and filename
+
+
+
 ## DESeq2
