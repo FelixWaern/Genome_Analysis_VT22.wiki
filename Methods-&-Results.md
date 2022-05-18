@@ -49,7 +49,19 @@ FastQC checks the quality of the reads and provides an easy to understand report
 
 ### Before Trimmomatic
 
+[[https://user-images.githubusercontent.com/98013293/169160553-010d88a1-8ec3-4833-aac1-c66a8137354c.png]]
+
+[[https://user-images.githubusercontent.com/98013293/169160520-1dc4fdfe-b5fc-4c13-a498-9cfcad6b6ff8.png]]
+
+[[https://user-images.githubusercontent.com/98013293/169160585-fab97170-7dce-4681-a687-b24c96ad1085.png]]
+
 ### After Trimmomatic
+
+[[]]
+
+[[]]
+
+[[]]
 
 Results: The analysis and information gained from these graphs will be discussed in the last section "Discussion". 
 
