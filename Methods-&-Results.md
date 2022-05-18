@@ -114,7 +114,7 @@ The actual code is written in R and called on from a bash script which was sent 
 
 A p-value of 0.05 is statistically significant which is what I used. The results are presented below, one where log fold change is shrunk to help with visualization and one with the normal result, as well as a count plot for the gene expression levels. We start with the count plot.
 
-                                                       INSERT_count_plot here
+![](![count_005](https://user-images.githubusercontent.com/98013293/169119221-7c97806b-fc81-45de-bd58-deeadbf1ec10.png))
 
 For this feature, IFBECJGK_00343, we see that the contineous culture hade a lot higher expression level compared to the mineral cultures. I was unfortunetly unable to identify what this but it clearly shows how the cultures differ in expression levels. This feature, is just one of the many dots in the plots below where every dot is a feature. 
 
