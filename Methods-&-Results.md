@@ -12,12 +12,17 @@ Assemble the genome from PacBio reads with canu with the following paramter sett
 6. -pacbio. What sort of reads we have, which are from pacbio.
 7. Our input directory, where we chose the raw data folder with everything ending with .fastq.gz
 
+
+Result: A assembled genome ready for evaluation.
+
 ## Quast. 
 
 Evaluate the assembly. Used the following parameters: 
 
 1. Reference genome (-R). Reference genome to compare to, set as raw_data/reference/OBMB01.fasta 
 2. Our genome. Set as our assembled genome from canu. 
+
+Result: Hade issues interpreting the evaluation but lab teacher said it was fine and I could move on with the analysis. 
 
 ## prokka. 
 
