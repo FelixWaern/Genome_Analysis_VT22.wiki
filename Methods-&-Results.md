@@ -47,6 +47,12 @@ Genomic comparisson. Used the following parameters:
 
 FastQC checks the quality of the reads and provides an easy to understand report. This is done before and after the trimming of the reads. The report produces lots of usefull graphs and statistics, however 3 of them were particularly intressting for me; "Quality sccores across all bases", "Quality score distribution over all sequences", and "Distribution of sequence length over all sequences". They are presented below, first before trimmomatic then after. 
 
+RNA read evaluation. Used the following parameters:
+
+1. Path to reads. Set to the raw_data/RNA_raw_data/*  That is all reads.
+2. Number of threads (-t) Set to 4. That is the same number as cores specified.
+3. Output (-o). Specifiy the output directory and file name
+
 ### Before Trimmomatic
 
 [[https://user-images.githubusercontent.com/98013293/169160553-010d88a1-8ec3-4833-aac1-c66a8137354c.png]]
@@ -65,11 +71,6 @@ FastQC checks the quality of the reads and provides an easy to understand report
 
 Results: The analysis and information gained from these graphs will be discussed in the last section "Discussion". 
 
-RNA read evsaluation. Used the following parameters:
-
-1. Path to reads. Set to the raw_data/RNA_raw_data/*  That is all reads.
-2. Number of threads (-t) Set to 4. That is the same number as cores specified.
-3. Output (-o). Specifiy the output directory and file name
 
 ## Trimmomatic. 
 
