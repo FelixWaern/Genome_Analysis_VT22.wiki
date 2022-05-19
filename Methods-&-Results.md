@@ -51,7 +51,8 @@ Artemis is a visualization tool for comparing sequences. I was having issues run
 
 act /home/fewa6597/genome_analysis/Genome_Analysis_VT22/results/canu/assembled_genome.contigs.fasta /home/fewa6597/genome_analysis/Genome_Analysis_VT22/results/blast/blastn_result.tab /home/fewa6597/genome_analysis/Genome_Analysis_VT22/data/ncbi-genomes-2022-05-11/GCF_000284315.1_ASM28431v1_genomic.fna
 
-act( artemis comparison tool) needs the sequences first then a comparisson file. It will the open a tool on your screen where the comparisson is visualized. I was having issues getting a nice snapshot of the comparisson but the two pictures below should suffice for an explanation. The first picture shows all the places where the two sequences are similar, red mean ???? and blue means???, and the second picture shows how many places that is.
+act( artemis comparison tool) needs the sequences first then a comparisson file. It will the open a tool on your screen where the comparisson is visualized. I was having issues getting a nice snapshot of the comparisson but the two pictures below should suffice for an explanation. This article: https://academic.oup.com/bioinformatics/article/21/16/3422/216339 provided som explanations.
+The first picture shows all the places where the two sequences are similar, red means forwards matches and blue means reverse matches, and the second picture shows how many places that is.
 
 [[https://user-images.githubusercontent.com/98013293/169257418-5dadfc77-a53e-4137-8781-393c8ed01cf7.png]]
 
