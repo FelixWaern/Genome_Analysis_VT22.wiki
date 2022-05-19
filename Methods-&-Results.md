@@ -167,6 +167,8 @@ The results from the lab are discussed in the next section, "Discussion".
 
 ## Discussion
 
+### Artemis results:
+
 ### FastQC results:
 
 ### blastn results:
