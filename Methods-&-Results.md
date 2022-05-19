@@ -182,8 +182,6 @@ The last images show us the distribution of sequence lengths over all sequences.
 
 I believe all of these are good signs of the positive effects of trimmings since this has given me less variation in my reads and a overall higher quality of reads. 
 
-### blastn results:
-
 ### DESeq2 results:
 
 ### Overall
