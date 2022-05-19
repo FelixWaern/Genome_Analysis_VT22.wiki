@@ -190,6 +190,19 @@ What these features are however would require furher analysis but if I would con
 
 ### Overall
 
+Overall, the results from this project were similar to those of the article. My goals were the following: 
+
+* Assemble a complete genome. 
+* Annotate that genome. 
+* Compare the expression under different conditions.
+
+All of these goals and perform synteny comparisson between the assembled genome and a closely related genome has been done succesfully. This shows that under different conditions the bacteria L.ferriphilum DSM 14647T will change it's expression quite drastically depending on it's enviroment. Moreover the project has shown; 
+
+* How a pipeline for these goals can look like.
+* How the results from differnt forms of analysis can be interpreted.
+* How remote computing for genome analysis can be done.
+* How to replicate the results from other studies
+
 ## Conclusion
 
 
