@@ -53,9 +53,9 @@ act /home/fewa6597/genome_analysis/Genome_Analysis_VT22/results/canu/assembled_g
 
 act( artemis comparison tool) needs the sequences first then a comparisson file. It will the open a tool on your screen where the comparisson is visualized. I was having issues getting a nice snapshot of the comparisson but the two pictures below should suffice for an explanation. The first picture shows all the places where the two 
 
-[[https://user-images.githubusercontent.com/98013293/169256679-838ab358-b667-4b3e-a063-f70a301fbf83.png]]
+[[https://user-images.githubusercontent.com/98013293/169257418-5dadfc77-a53e-4137-8781-393c8ed01cf7.png]]
 
-[[https://user-images.githubusercontent.com/98013293/169256729-062722b6-3dd6-4876-8426-b4242b187bb9.png]]
+[[https://user-images.githubusercontent.com/98013293/169257492-10506f69-5608-4f16-8f90-98f308fbaca5.png]]
 
 Results: A interactive view of the comparisson between the two sequences. The results are discussed in the last section "Discussion".
 
