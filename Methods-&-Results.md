@@ -151,8 +151,15 @@ The results from the lab are discussed in the next section, "Discussion".
 
 ## Discussion
 
+### FastQC results:
 
+### blastn results:
 
+### DESeq2 results:
+
+### Overall
+
+## Conclusion
 
 
 
