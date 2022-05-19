@@ -6,46 +6,54 @@
 
 > -----Raw Data
 
-> -----Meta Data
-
-> -----Trimmed Data
-
-### Intermediate 
+> -----Reference Data
 
 ### Results
 
 > ----README
 
-> ----figures
+> ----blast
 
-> ----reports
+> ----bwa
 
-> ----tables
+> ----canu
+
+> ----deseq
+
+> ----fastqc
+
+> ----htseq
+
+> ----prokka
+
+> ----quast_results
+
+> ----trimmomatic
 
 ### Code
 
 > ----README
 
-> ----Read_trimming
+> ----1_genome_assembly
 
-> ----Genome_assembly
+> ----2_assembly_evaluation
 
-> ----Genome_annotation
+> ----3_genome_annotation
 
-> ----Genomic_comparisson
+> ----4_genomic_comparisson
 
-> ----Alignment
+> ----5_read_trimming
 
-> ----Counting
+> ----6_alignment
 
-> ----Differential_expression
+> ----7_counting
+
+> ----8_differential_expression
 
 > ----visualization
 
-### Logs
+> ----RNA_read_evaluation
 
-> ----README
+> ----common_sample_code
 
-### Scratch 
-
-> ----README
+> ----command_for_git
