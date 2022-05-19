@@ -174,6 +174,10 @@ As the pictures show the two sequences are actually quite different. 158 similar
 
 ### FastQC results:
 
+The three different images from the FastQC report shows first that the quality is more even after trimming. That is that the quality does not decrease at for nucleotides at the far end of the sequence. This is common for Illumina sequencing since missmatches proliferate in the sequencing which leads to an exponential decrease in quality. This is why trimming is so important, to have a even quality for all bases. 
+
+The second image shows us the 
+
 ### blastn results:
 
 ### DESeq2 results:
