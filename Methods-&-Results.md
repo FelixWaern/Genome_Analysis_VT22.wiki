@@ -176,7 +176,11 @@ As the pictures show the two sequences are actually quite different. 158 similar
 
 The three different images from the FastQC report shows first that the quality is more even after trimming. That is that the quality does not decrease at for nucleotides at the far end of the sequence. This is common for Illumina sequencing since missmatches proliferate in the sequencing which leads to an exponential decrease in quality. This is why trimming is so important, to have a even quality for all bases. 
 
-The second image shows us the 
+The second image shows us how lower mean quality scores have been removed. For example, before trimming there were around 1 million reads with a avarage quality score of 30 (phred score), and afterwards this was more than halved. So the avarge quality per read has increased. 
+
+The last images show us the distribution of sequence lengths over all sequences. We clearly see a drastic change between the two graphs and now we almost only have one length of sequence.
+
+I believe all of these are good signs of the positive effects of trimmings since this has given me less variation in my reads and a overall higher quality of reads. 
 
 ### blastn results:
 
