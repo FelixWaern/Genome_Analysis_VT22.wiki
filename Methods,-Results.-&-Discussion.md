@@ -190,6 +190,12 @@ What these features are however would require furher analysis but if I would con
 
 ### Overall
 
+From the student manual the main analyses from the article were: 
+
+* De novo assembly of long reads obtained using PacBio sequencing
+
+* Transcriptomics and differential expression analyses of L. ferriphilum grown incontinuous cultures with ferrous iron and in bioleaching cultures containing chalcopyrite, an abundant ferric mineral found in biomining environments.
+
 Overall, the results from this project were similar to those of the article. My goals were the following: 
 
 * Assemble a complete genome. 
