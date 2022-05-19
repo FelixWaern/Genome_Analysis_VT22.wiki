@@ -211,7 +211,7 @@ All of these goals and perform synteny comparisson between the assembled genome 
 
 ## Conclusion
 
-I chose not to answer the additional questions from the lab manual or extra analysis. 
+I chose not to answer the all additional questions from the lab manual, however some have been answered just through my discussion or explanation of tools used. Nor have I done the extra analysis. 
 
 Assembling a geneome and then performing all the steps leading up to differntial expression analysis does not neccisarily need to be a difficult task. Sometimes results can be difficult to interpret and the tools can have confusing documentation but with patiance and online resources the actuall steps are not that hard.
 
