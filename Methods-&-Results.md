@@ -43,6 +43,22 @@ Genomic comparisson. Used the following parameters:
 3. Tabular output format(-outfmt) Set as 6 which means gapopen
 4. output file(-out) Set to the result directory and named the file
 
+Results: A tabular comparisson file. The result itself is difficult to interpret so a visualization tool can be used. I used Artemis.
+
+## Artemis.
+
+Artemis is a visualization tool for comparing sequences. I was having issues running it but ended with running a command directly and not through a sent script onto Uppmax. After having loaded bioinfo-tools and artemis this was run:
+
+act /home/fewa6597/genome_analysis/Genome_Analysis_VT22/results/canu/assembled_genome.contigs.fasta /home/fewa6597/genome_analysis/Genome_Analysis_VT22/results/blast/blastn_result.tab /home/fewa6597/genome_analysis/Genome_Analysis_VT22/data/ncbi-genomes-2022-05-11/GCF_000284315.1_ASM28431v1_genomic.fna
+
+act( artemis comparison tool) needs the sequences first then a comparisson file. It will the open a tool on your screen where the comparisson is visualized. I was having issues getting a nice snapshot of the comparisson but the two pictures below should suffice for an explanation. 
+
+INSERT PIC 1
+
+INSERT PIC 2
+
+Results: A interactive view of the comparisson between the two sequences. The results are discussed in the last section "Discussion".
+
 ## FastQC. 
 
 FastQC checks the quality of the reads and provides an easy to understand report. This is done before and after the trimming of the reads. The report produces lots of usefull graphs and statistics, however 3 of them were particularly intressting for me; "Quality sccores across all bases", "Quality score distribution over all sequences", and "Distribution of sequence length over all sequences". They are presented below, first before trimmomatic then after. 
