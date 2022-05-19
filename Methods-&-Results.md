@@ -184,6 +184,8 @@ I believe all of these are good signs of the positive effects of trimmings since
 
 ### DESeq2 results:
 
+
+
 ### Overall
 
 ## Conclusion
