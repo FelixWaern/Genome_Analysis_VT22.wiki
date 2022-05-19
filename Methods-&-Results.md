@@ -170,6 +170,8 @@ The results from the lab are discussed in the next section, "Discussion".
 
 ### Artemis results:
 
+As the pictures show the two sequences are actually quite different. 158 similar places is a lot lower than what I would have expected from a strain from the same species. Looking closer at the individual lines of however they do have lengths which would correspond to genes which would probably be the conserved regions of important features. This would leave me to believe that there are around 158 essential features for this species. There is no distinct pattern in the similarity except that most sequences that are similar have not been moved very far which is what would be expected.
+
 ### FastQC results:
 
 ### blastn results:
