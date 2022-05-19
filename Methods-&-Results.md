@@ -184,7 +184,9 @@ I believe all of these are good signs of the positive effects of trimmings since
 
 ### DESeq2 results:
 
+Generally, most features are around 0, which is what we would expect since they are the same species and they would have to express a lot of things just to stay alive, these would be the housekeeping genes. Looking at the two latter plots of the DESeq2 run we clearly see that some features are a lot more expressed in one sample compared to the other however. It would also appear that the contineous culture has a lot more highly expressed genes of statistical significance that are not as present in the other culture compared the other. Otherwise the two cultures are pretty much a mirror of each other, both have some up regulated genes, or possibly down regulated, from these plots it's impossible to determine. 
 
+What these features are however would require furher analysis but if I would continue studying these bacteria I would probably look at the highly expressed features at the top of the graphs for the contineous cultures and try and identify how these are expressed in the mineral culture and what their function is. 
 
 ### Overall
 
