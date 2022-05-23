@@ -160,7 +160,7 @@ For this feature, IFBECJGK_00343, we see that the contineous culture hade a lot 
 
 [[https://user-images.githubusercontent.com/98013293/169157691-2ed159be-61b8-4e0d-b82f-8fd61f541169.png]]
 
-According to the guide, the estimates are "the estimates are of the logarithmic fold change log2(contineous/mineral)". Which means that if there is no differenece 1/1, then we would get 0 and if contineous has a higher expression rate than mineral then it will be positive and if mineral has a higher expresssion rate then negative. Now, the guide explains that the first plot, res_plot_005, "shows the log2 fold changes attributable to a given variable over the mean of normalized counts for all the samples in the DESeqDataSet". Which is our dataset in our case. The blue dots correspond a p-value below 0.05 (Similiar to the guide but with our p-values). "Points which fall out of the window are plotted as open triangles pointing either up or down." 
+According to the guide, the estimates are "the estimates are of the logarithmic fold change log2(contineous/mineral)". Which means that if there is no differenece 1/1, then we would get 0 and if mineral has a higher expression rate than contineous then it will be positive and if contineous has a higher expresssion rate then negative. Now, the guide explains that the first plot, res_plot_005, "shows the log2 fold changes attributable to a given variable over the mean of normalized counts for all the samples in the DESeqDataSet". Which is our dataset in our case. The blue dots correspond a p-value below 0.05 (Similiar to the guide but with our p-values). "Points which fall out of the window are plotted as open triangles pointing either up or down." 
 The guide explains the second plot as the following: "...shrunken log2 fold changes, which remove the noise associated with log2 fold changes from low count genes without requiring arbitrary filtering thresholds."
 
 
@@ -184,9 +184,9 @@ I believe all of these are good signs of the positive effects of trimmings since
 
 ### DESeq2 results:
 
-Generally, most features are around 0, which is what we would expect since they are the same species and they would have to express a lot of things just to stay alive, these would be the housekeeping genes. Looking at the two latter plots of the DESeq2 run we clearly see that some features are a lot more expressed in one sample compared to the other however. It would also appear that the contineous culture has a lot more highly expressed genes of statistical significance that are not as present in the other culture compared the other. Otherwise the two cultures are pretty much a mirror of each other, both have some up regulated genes, or possibly down regulated, from these plots it's impossible to determine. 
+Generally, most features are around 0, which is what we would expect since they are the same species and they would have to express a lot of things just to stay alive, these would be the housekeeping genes. Looking at the two latter plots of the DESeq2 run we clearly see that some features are a lot more expressed in one sample compared to the other however. It would also appear that the mineral culture has a lot more highly expressed genes of statistical significance that are not as present in the other culture compared the other. Otherwise the two cultures are pretty much a mirror of each other, both have some up regulated genes, or possibly down regulated, from these plots it's impossible to determine. 
 
-What these features are however would require furher analysis but if I would continue studying these bacteria I would probably look at the highly expressed features at the top of the graphs for the contineous cultures and try and identify how these are expressed in the mineral culture and what their function is. 
+What these features are however would require furher analysis but if I would continue studying these bacteria I would probably look at the highly expressed features at the top of the graphs for the mineral cultures and try and identify how these are expressed in the contineous culture and what their function is. 
 
 ### Overall
 
